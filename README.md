@@ -1,40 +1,40 @@
 # Natã Bracho
-# 💼 About Me
+# About Me
 Professional with over 20 years of experience in information technology, passionate about innovation and digital transformation. I work with responsibility and commitment in the pursuit of efficient solutions that drive the technological evolution of companies and projects. I have solid experience in IT team supervision, network infrastructure, technical support, digital security, and systems development.
 
-# 🛠️ Hard Skills
+# Hard Skills
 - IT infrastructure and networks
 - Technical support and system maintenance
 - Systems development
 - Digital security
 - Installation and configuration of servers and security cameras
 
-# 🤝 Soft Skills
+# Soft Skills
 - Effective communication
 - Teamwork
 - Organization
 - Creativity
 - Flexibility
   
-# 🎓 Education
+# Education
 2024 – Current (in progress)
-📘 Software Engineering  – [Anhanguera](https://www.anhanguera.com)
+  Software Engineering  – [Anhanguera](https://www.anhanguera.com)
 Undergraduate degree in progress with a focus on systems development, software architecture, and modern engineering practices.
 
 2025 – Current (in progress)
-🖥️ Systems Development – [SENAI](https://www.senai-ce.org.br/paginas/unidade-juazeiro-do-norte)
+  Systems Development – [SENAI](https://www.senai-ce.org.br/paginas/unidade-juazeiro-do-norte)
 Technical training in progress, with solid education in various areas of Information Technology, ranging from fundamentals and infrastructure to development, modeling, implementation, maintenance, and system testing.
 
 2019 (completed)
-📖 Bachelor's Degree in Theology – [Faculdade Batista Regular](https://www.faculdadebatistacariri.edu.br)
+  Bachelor's Degree in Theology – [Faculdade Batista Regular](https://www.faculdadebatistacariri.edu.br)
 Complete theological education with a focus on critical thinking, biblical exegesis, and studies in the original languages — Hebrew and Greek — for contextual interpretation of the Scriptures.
 
 2013 (completed)
-🛢️ Technology in Oil, Gas and Biofuels – [Universidade Potiguar (RN)](https://www.unp.br)
+  Technology in Oil, Gas and Biofuels – [Universidade Potiguar (RN)](https://www.unp.br)
 Complete technological higher education degree, focusing on industrial processes, operational safety, and management of renewable and non-renewable energy resources.
 
 2006 (completed)
-💻 Information Systems Technician – [T&T Informática](https://www.instagram.com/tetcursos_oficial)
+  Information Systems Technician – [T&T Informática](https://www.instagram.com/tetcursos_oficial)
 Technical training with a focus on networks, computer maintenance, technical support, and graphic design
 
 
