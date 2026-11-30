@@ -31,7 +31,7 @@ No **FluxID**, um projeto em equipe, sou idealizador, líder e desenvolvedor da 
 
 - **Visão do negócio:** começo pelo problema de quem vai usar o sistema.
 - **Experiência com operação:** redes, servidores, firewall, backup e suporte no dia a dia de empresas.
-- **Liderança e comunicação:** supervisionei equipe de TI, liderei 5 pessoas no FluxID e conduzi um pitch premiado.
+- **Liderança e comunicação:** supervisionei equipe de TI, liderei uma equipe de 5 pessoas no FluxID e conduzi um pitch premiado.
 - **Facilidade para aprender:** já usei TypeScript, C#, Dart e C++ em projetos diferentes.
 - **Uso responsável de IA:** trabalho com Claude Code como apoio, com revisão e validação humana.
 
