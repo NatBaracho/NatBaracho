@@ -4,6 +4,8 @@
 
 **Primeiro o problema, depois a linguagem.** Não fico preso a uma única tecnologia: escolho a ferramenta que o projeto pede e aprendo o que for preciso. Meus projetos já passaram por TypeScript, JavaScript, C#, Dart e C++.
 
+🇧🇷 **Competindo na Etapa Nacional do INTEGRA SENAI 2026** com o FluxID
+
 🏆 **1º lugar no Grand Prix SENAI de Inovação** (Etapa Escolar, 2026) · **Destaque em Comunicação e Pitch** no INTEGRA SENAI 2026 (Etapa Regional)
 
 📍 Juazeiro do Norte, CE · 💻 Disponível para trabalho **100% remoto**
