@@ -2,7 +2,7 @@
 
 ### Desenvolvedor de software em início de carreira, com mais de 15 anos de TI
 
-**Primeiro o problema, depois a linguagem.** Não fico preso a uma única tecnologia: escolho a ferramenta que o projeto pede e aprendo o que for preciso. Meus projetos já passaram por TypeScript, JavaScript, C#, Dart e C++.
+Meus projetos já passaram por TypeScript, JavaScript, C#, Dart e C++.
 
 🇧🇷 **Competindo na Etapa Nacional do INTEGRA SENAI 2026** com o FluxID
 
@@ -32,7 +32,7 @@ No **FluxID**, um projeto em equipe, sou idealizador, líder e desenvolvedor da 
 - **Visão do negócio:** começo pelo problema de quem vai usar o sistema.
 - **Experiência com operação:** redes, servidores, firewall, backup e suporte no dia a dia de empresas.
 - **Liderança e comunicação:** supervisionei equipe de TI, liderei 5 pessoas no FluxID e conduzi um pitch premiado.
-- **Facilidade para aprender:** mudo de linguagem e de plataforma conforme o projeto.
+- **Facilidade para aprender:** já usei TypeScript, C#, Dart e C++ em projetos diferentes.
 - **Uso responsável de IA:** trabalho com Claude Code como apoio, com revisão e validação humana.
 
 ## 🛠️ Tecnologias que já usei em projetos
