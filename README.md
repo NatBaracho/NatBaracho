@@ -60,7 +60,7 @@ No **FluxID**, um projeto em equipe, sou idealizador, líder e desenvolvedor da 
 ## 🎓 Formação
 
 - **Engenharia de Software** — Anhanguera (início em 2024, trancado)
-- **Técnico em Desenvolvimento de Sistemas** — SENAI Juazeiro do Norte (cursando, até fev. 2027)
+- **Técnico em Desenvolvimento de Sistemas** — SENAI Juazeiro do Norte (formatura em 11 de dezembro de 2026)
 - **Desenvolvedor Front-end – React (200h)** — SENAI (2026)
 - **Teologia** — Faculdade Batista do Cariri (2019)
 - **Petróleo e Gás e Biocombustíveis** — Universidade Potiguar (2013)
