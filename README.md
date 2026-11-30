@@ -59,7 +59,7 @@ No **FluxID**, um projeto em equipe, sou idealizador, líder e desenvolvedor da 
 
 ## 🎓 Formação
 
-- **Engenharia de Software** — Anhanguera (cursando, até dez. 2027)
+- **Engenharia de Software** — Anhanguera (início em 2024, trancado)
 - **Técnico em Desenvolvimento de Sistemas** — SENAI Juazeiro do Norte (cursando, até fev. 2027)
 - **Desenvolvedor Front-end – React (200h)** — SENAI (2026)
 - **Teologia** — Faculdade Batista do Cariri (2019)
@@ -69,4 +69,4 @@ No **FluxID**, um projeto em equipe, sou idealizador, líder e desenvolvedor da 
 
 ### 📫 Vamos conversar?
 
-Busco uma oportunidade como **desenvolvedor júnior ou estagiário**. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/nat%C3%A3-baracho-7a997934a).
+Busco uma oportunidade como **desenvolvedor júnior**. Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/nat%C3%A3-baracho-7a997934a).
